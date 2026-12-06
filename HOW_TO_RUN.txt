@@ -1,0 +1,11 @@
+Double-click Galagatris.exe, then pick a mode:
+  1 = play as TETRIS (CPU flies the ship)
+  2 = play as SHIP   (CPU drops the blocks)
+  3 = two players, local
+UP/DOWN select, LEFT/RIGHT = CPU difficulty, ENTER start.
+
+Tetris:  A/D move, W rotate, S soft drop, E hard drop, Q launch missile
+         (in 1-player mode the arrow keys / Space / X also work)
+Ship:    LEFT/RIGHT move, UP or Right Shift fire
+         (in 1-player mode A/D and Space/W also work)
+P = pause, M = menu, Esc = quit
